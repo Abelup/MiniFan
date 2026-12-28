@@ -1,0 +1,25 @@
+# Local builds
+/build/
+/.build/
+/DerivedData/
+*.dSYM/
+*.xcarchive/
+*.zip
+*.dmg
+*.pkg
+
+# macOS and per-user Xcode state
+.DS_Store
+xcuserdata/
+*.xcuserstate
+.swiftpm/
+
+# Local configuration and signing material
+.env
+.env.*
+*.p12
+*.p8
+*.key
+*.mobileprovision
+*.provisionprofile
+*.log
